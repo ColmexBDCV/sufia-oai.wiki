@@ -1,0 +1,3 @@
+We need to add CVU and ORCID properties to our Generic Works, and we need them to be part of the creator and colaborator fields in the OAI API 'Get Record' response.
+
+This entails modifying the model's metadata, the solr_document that provides methods to get metadata from the Solr Document, the forms that allow users to create and edit this metadata, the view that displays work and its metadata, the OAI xml response, and the tests that ensure all of the pieces are working correctly.
