@@ -4,13 +4,14 @@ This entails modifying the model's metadata, the solr_document that provides met
 
 ## The Changed Files 
 
+### Catalog Controller (Blacklight)
 * [Catalog Controller](https://github.com/ColmexBDCV/sufia-oai/blob/da0467560ef0e8df9959d3b18fa5fbdac2ca751e/app/controllers/catalog_controller.rb#L108)
 
-## Form for Create and Edit
+### Form for Create and Edit
 
 * [Generic Work Form](https://github.com/ColmexBDCV/sufia-oai/blob/da0467560ef0e8df9959d3b18fa5fbdac2ca751e/app/forms/curation_concerns/generic_work_form.rb#L20)
 
-## Metadata in the model, and Solr Document, and method to get the data easily from Solr Document
+### Metadata in the model, and Solr Document, and method to get the data easily from Solr Document
 
 * [Metadata Index Terms](https://github.com/ColmexBDCV/sufia-oai/blob/da0467560ef0e8df9959d3b18fa5fbdac2ca751e/app/models/concerns/metadata_index_terms.rb#L100-L102)
 
@@ -21,7 +22,6 @@ This entails modifying the model's metadata, the solr_document that provides met
 ### View changes to display the new metadata
 
 * [Work Show Presenter](https://github.com/ColmexBDCV/sufia-oai/blob/da0467560ef0e8df9959d3b18fa5fbdac2ca751e/app/presenters/sufia/work_show_presenter.rb#L9)
-
 
 ### OAI 
 
