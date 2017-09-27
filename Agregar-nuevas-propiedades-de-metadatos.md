@@ -23,13 +23,19 @@ Esto implica modificar los metadatos del modelo, el archivo solr_document que pr
 
 * [Work Show Presenter](https://github.com/ColmexBDCV/sufia-oai/blob/da0467560ef0e8df9959d3b18fa5fbdac2ca751e/app/presenters/sufia/work_show_presenter.rb#L9)
 
+* [Generic Work Helper](https://github.com/ColmexBDCV/sufia-oai/blob/075553bc303e059acfaeb8076052f1fcb5fa9d14/app/helpers/generic_work_helper.rb#L14)
+
 ### OAI 
 
 * [OAI Controller](https://github.com/ColmexBDCV/sufia-oai/blob/da0467560ef0e8df9959d3b18fa5fbdac2ca751e/app/controllers/api/v1/oai_controller.rb#L13)
 
 ### Tests
 
-* [OAI Feature test](https://github.com/ColmexBDCV/sufia-oai/blob/da0467560ef0e8df9959d3b18fa5fbdac2ca751e/spec/features/oai/oai_pmh_spec.rb)
+* [OAI Feature Test](https://github.com/ColmexBDCV/sufia-oai/blob/da0467560ef0e8df9959d3b18fa5fbdac2ca751e/spec/features/oai/oai_pmh_spec.rb)
+
+* [Work Show Feature Test](https://github.com/ColmexBDCV/sufia-oai/blob/075553bc303e059acfaeb8076052f1fcb5fa9d14/spec/features/works/work_show_spec.rb)
+
+* [Work Presenter Test](https://github.com/ColmexBDCV/sufia-oai/blob/075553bc303e059acfaeb8076052f1fcb5fa9d14/spec/presenters/sufia/work_show_presenter_spec.rb)
 
 * [Work Metadata](https://github.com/ColmexBDCV/sufia-oai/blob/da0467560ef0e8df9959d3b18fa5fbdac2ca751e/spec/models/concerns/work_metadata.rb#L9)
 
