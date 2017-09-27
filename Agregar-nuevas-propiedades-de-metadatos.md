@@ -1,8 +1,8 @@
-We need to add several new properties to our Generic Works. First among them are CVU and ORCID fields, which we need to add into the creator and colaborator fields in the OAI API 'Get Record' response.
+Necesitamos agregar varias propiedades nuevas a nuestras Obras Generales. El primero de ellos son los campos CVU y ORCID, que necesitamos agregar a los campos creador y colaborador en la respuesta 'Get Record' de la API OAI.
 
-This entails modifying the model's metadata, the solr_document that provides methods to get metadata from the Solr Document, the forms that allow users to create and edit this metadata, the view that displays work and its metadata, the OAI xml response, and the tests that ensure all of the pieces are working correctly.
+This entails modifying the model's metadata, the solr_document file that provides methods to get metadata from the Solr Document, the form that allows users to create and edit this metadata, the view files that display works and their metadata, the OAI xml response, and the tests that ensure all of these pieces are working correctly.
 
-## The Changed Files 
+## Los archivos modificados 
 
 ### Catalog Controller (Blacklight)
 * [Catalog Controller](https://github.com/ColmexBDCV/sufia-oai/blob/da0467560ef0e8df9959d3b18fa5fbdac2ca751e/app/controllers/catalog_controller.rb#L108)
