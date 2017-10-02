@@ -47,6 +47,8 @@ Esto implica modificar los metadatos del modelo, el archivo solr_document que pr
 
 * [OAI Controller](https://github.com/ColmexBDCV/sufia-oai/blob/da0467560ef0e8df9959d3b18fa5fbdac2ca751e/app/controllers/api/v1/oai_controller.rb#L13)
 
+* [OAI xml for creator field, add 'orcid' and 'cvu' metadata](https://github.com/ColmexBDCV/sufia-oai/blob/23611b70d143f9dedfdae3e6c268a876d447ca82/app/models/concerns/blacklight/document/dublin_core.rb#L47-L65)
+
 ### Tests
 
 * [OAI Feature Test](https://github.com/ColmexBDCV/sufia-oai/blob/da0467560ef0e8df9959d3b18fa5fbdac2ca751e/spec/features/oai/oai_pmh_spec.rb)
