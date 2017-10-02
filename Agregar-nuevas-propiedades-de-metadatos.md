@@ -25,6 +25,24 @@ Esto implica modificar los metadatos del modelo, el archivo solr_document que pr
 
 * [Generic Work Helper](https://github.com/ColmexBDCV/sufia-oai/blob/075553bc303e059acfaeb8076052f1fcb5fa9d14/app/helpers/generic_work_helper.rb#L14)
 
+### Batch Import
+* [Imports Controller](https://github.com/ColmexBDCV/sufia-oai/blob/1f6579b2857c283b76fe81667e8e0770298e59d0/app/controllers/imports_controller.rb#L64)
+
+* [Import Model - update import configuration settings](https://github.com/ColmexBDCV/sufia-oai/blob/1f6579b2857c283b76fe81667e8e0770298e59d0/app/models/import.rb#L171)
+
+* [Import Model - update import configuration settings](https://github.com/ColmexBDCV/sufia-oai/blob/1f6579b2857c283b76fe81667e8e0770298e59d0/app/models/import.rb#L179)
+
+* [Configuration for Import Locations](https://github.com/ColmexBDCV/sufia-oai/blob/1f6579b2857c283b76fe81667e8e0770298e59d0/config/initializers/custom.rb)
+  Edited Configuration so that development and test environments use directories in Rails app for importing 
+
+* [Import Field Mapping](https://github.com/ColmexBDCV/sufia-oai/blob/1f6579b2857c283b76fe81667e8e0770298e59d0/app/models/import_field_mapping.rb#L4)
+
+* [Import Item](https://github.com/ColmexBDCV/sufia-oai/blob/1f6579b2857c283b76fe81667e8e0770298e59d0/app/models/osul/import/item.rb#L143)
+
+* [Batch Import Service](https://github.com/ColmexBDCV/sufia-oai/blob/1f6579b2857c283b76fe81667e8e0770298e59d0/app/services/batch_import_service.rb) 
+
+* [Batch Import Service Spec](https://github.com/ColmexBDCV/sufia-oai/blob/29c63fd3d2a045f3737399ba35c92b83a271cbd0/spec/services/batch_import_service_spec.rb)
+
 ### OAI 
 
 * [OAI Controller](https://github.com/ColmexBDCV/sufia-oai/blob/da0467560ef0e8df9959d3b18fa5fbdac2ca751e/app/controllers/api/v1/oai_controller.rb#L13)
