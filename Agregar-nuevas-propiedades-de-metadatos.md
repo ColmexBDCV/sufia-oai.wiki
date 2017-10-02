@@ -33,7 +33,7 @@ Esto implica modificar los metadatos del modelo, el archivo solr_document que pr
 * [Import Model - update import configuration settings](https://github.com/ColmexBDCV/sufia-oai/blob/1f6579b2857c283b76fe81667e8e0770298e59d0/app/models/import.rb#L179)
 
 * [Configuration for Import Locations](https://github.com/ColmexBDCV/sufia-oai/blob/1f6579b2857c283b76fe81667e8e0770298e59d0/config/initializers/custom.rb)
-  Edited Configuration so that development and test environments use directories in Rails app for importing 
+  Configuración editada para que los entornos de desarrollo y prueba utilicen directorios en la aplicación Rails para importar 
 
 * [Import Field Mapping](https://github.com/ColmexBDCV/sufia-oai/blob/1f6579b2857c283b76fe81667e8e0770298e59d0/app/models/import_field_mapping.rb#L4)
 
