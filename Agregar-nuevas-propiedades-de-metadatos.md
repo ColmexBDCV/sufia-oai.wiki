@@ -49,6 +49,8 @@ Esto implica modificar los metadatos del modelo, el archivo solr_document que pr
 
 * [OAI xml for creator field, add 'orcid' and 'cvu' metadata](https://github.com/ColmexBDCV/sufia-oai/blob/044c09dc7ff0767465aaf465dcb8690449669c3e/app/models/concerns/blacklight/document/dublin_core.rb#L33-L38) 
 
+* [OAI xml, CONACYT requirement - orcid & cvu in creator:id](https://github.com/ColmexBDCV/sufia-oai/blob/autocomplete_db/app/models/concerns/blacklight/document/dublin_core.rb)
+
 ### Tests
 
 * [OAI Feature Test](https://github.com/ColmexBDCV/sufia-oai/blob/da0467560ef0e8df9959d3b18fa5fbdac2ca751e/spec/features/oai/oai_pmh_spec.rb)
