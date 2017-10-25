@@ -1,1 +1,1 @@
-Bienvenido a la wiki de sufia-oai!
+¡Bienvenido a la wiki de sufia-oai! Aquí es donde documentamos los cambios que hicimos para cumplir con los requisitos de Conacyt y todas las herramientas de desarrollo que estamos utilizando a lo largo del camino.
